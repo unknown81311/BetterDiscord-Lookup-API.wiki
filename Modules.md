@@ -13,8 +13,8 @@
 ## getChannelId
 **code**: `this.getChannelId`
 
-**description**:
-gets the last Snowflake ID the client has visited
+**description**:<br>
+gets the last Snowflake ID the client has visited<br>
 if argument no.1 is used it will return the last channel visited in the guild 
 
 **arguments**:
