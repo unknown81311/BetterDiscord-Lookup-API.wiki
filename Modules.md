@@ -28,7 +28,7 @@ if argument no.1 is used it will return the last channel visited in the guild
 * WO: ƒ C(e,t,n,i)
 * Ym: ƒ b(e,t,n,i,r)
 * iV: ƒ A(e)
-* [rU: ƒ S(e,t,n)](https://github.com/unknown81311/BetterDiscord-Lookup-API/wiki/Modules#ru)
+* [rU: ƒ S(e,t,n)](https://github.com/unknown81311/BetterDiscord-Lookup-API/wiki/Modules#ru-message-emoji-reaction)
 * wX: ƒ T(e,t)
 
 ## rU (message emoji reaction)
