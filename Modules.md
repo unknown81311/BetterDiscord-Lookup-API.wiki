@@ -2,13 +2,23 @@
 **code**: `BdApi.Webpack.getModule(e=>e.getCurrentlySelectedChannelId)`
 
 **returns**:
-* getChannelId: ƒ (e)
+* [getChannelId: ƒ (e)](https://github.com/unknown81311/BetterDiscord-Lookup-API/wiki/Modules#getChannelId)
 * getCurrentlySelectedChannelId: ƒ (e)
 * getLastChannelFollowingDestination: ƒ ()
 * getLastSelectedChannelId: ƒ (e)
 * getLastSelectedChannels: ƒ (e)
 * getMostRecentSelectedTextChannelId: ƒ (e)
 * getVoiceChannelId: ƒ ()
+
+## getChannelId
+**code**: `this.getChannelId`
+
+**description**:
+gets the last Snowflake ID the client has visited
+if argument no.1 is used it will return the last channel visited in the guild 
+
+**arguments**:
+1. <string, guild Snowflake, optional>
 
 # FORUM_TOOLBAR
 **code**: `BdApi.Webpack.getModule((_) => Object.values(_).some((v) => v?.FORUM_TOOLBAR))`
