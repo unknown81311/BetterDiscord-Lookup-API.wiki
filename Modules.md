@@ -31,7 +31,7 @@ if argument no.1 is used it will return the last channel visited in the guild
 * [rU: ƒ S(e,t,n)](https://github.com/unknown81311/BetterDiscord-Lookup-API/wiki/Modules#ru)
 * wX: ƒ T(e,t)
 
-## rU
+## rU (message emoji reaction)
 **code**: `this.rU`
 
 **arguments**:
