@@ -22,8 +22,9 @@
 * wX: ƒ T(e,t)
 
 ## rU
+**code**: `this.rU`
 
 **arguments**:
-1. <string, channel ID>
-2. <string, message ID>
-3. `{id: <string, emoji ID>, name: <string, emoji ID>, animated: <boolean, true/false>}`
+1. <string, channel Snowflake>
+2. <string, message Snowflake>
+3. `{id: <string, emoji ID>, name: <string, emoji ID>, animated: <boolean, true/false, optional>}`
