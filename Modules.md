@@ -9,8 +9,19 @@
 * getLastSelectedChannels: ƒ (e)
 * getMostRecentSelectedTextChannelId: ƒ (e)
 * getVoiceChannelId: ƒ ()
-# addReaction
-**code**: `BdApi.Webpack.getModule((_) => Object.values(_).some((v) => v?.FORUM_TOOLBAR)).rU`
+
+# FORUM_TOOLBAR
+**code**: `BdApi.Webpack.getModule((_) => Object.values(_).some((v) => v?.FORUM_TOOLBAR))`
+
+**returns**:
+* TW: Object
+* WO: ƒ C(e,t,n,i)
+* Ym: ƒ b(e,t,n,i,r)
+* iV: ƒ A(e)
+* [rU: ƒ S(e,t,n)](https://github.com/unknown81311/BetterDiscord-Lookup-API/wiki/Modules#ru)
+* wX: ƒ T(e,t)
+
+## rU
 
 **arguments**:
 1. <string, channel ID>
