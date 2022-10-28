@@ -2,4 +2,4 @@
 `BdApi.Webpack.getModule(e=>e.getCurrentlySelectedChannelId)`
 
 # addReaction
-`BdApi.Webpack.getModule(e=>Object.values(e).some(v=>v?.FORUM_TOOLBAR)).rU`
+`BdApi.Webpack.getModule((exports, _, id)=>id=="777647" && exports?.rU).rU`
